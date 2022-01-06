@@ -4,9 +4,7 @@ Strings can be specified with `""` tags.
 
 Example:
 ```
-c="String"
-c
+PRINT("This is string")
 ```
 
-**Line 1:** Setting the variable as string.<br>
-**Line 2:** Printing the string value.
+**Line 1:** Printing a _string_ value
